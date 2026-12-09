@@ -124,7 +124,7 @@ Os projetos open source (placas, shields, módulos e firmware) ficam na organiza
 </picture>
 
 <p align="center">
-  <a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-zatkenneth%40gmail.com-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E--MAIL-zatkenneth%40gmail.com"/></a>
+  <a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-contato%40zatelectronic.com.br-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E-mail contato@zatelectronic.com.br"/></a>
   <a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WHATSAPP-CONTATO"/></a>
   <br/>
   <a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/INSTAGRAM-@ZATELECTRONIC-0B4386?style=for-the-badge&logo=instagram&logoColor=00A2FF&labelColor=021C40" alt="INSTAGRAM-@ZATELECTRONIC"/></a>
