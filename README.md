@@ -105,8 +105,8 @@ Os projetos open source (placas, shields, módulos e firmware) ficam na organiza
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KENNETHZAT&show_icons=true&locale=pt-br&hide_rank=true&count_private=true&bg_color=032B5E&title_color=00A2FF&text_color=FFFFFF&icon_color=00A2FF&border_color=1C5FA8" alt="Estatísticas"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KENNETHZAT&layout=compact&locale=pt-br&langs_count=6&bg_color=032B5E&title_color=00A2FF&text_color=FFFFFF&icon_color=00A2FF&border_color=1C5FA8" alt="Linguagens"/>
+  <img height="170" src="https://github-readme-stats-nine-ivory-55.vercel.app/api?username=KENNETHZAT&show_icons=true&locale=pt-br&hide_rank=true&count_private=true&bg_color=032B5E&title_color=00A2FF&text_color=FFFFFF&icon_color=00A2FF&border_color=1C5FA8&cache_seconds=0" alt="Estatísticas"/>
+  <img height="170" src="https://github-readme-stats-nine-ivory-55.vercel.app/api/top-langs/?username=KENNETHZAT&layout=compact&locale=pt-br&langs_count=6&bg_color=032B5E&title_color=00A2FF&text_color=FFFFFF&icon_color=00A2FF&border_color=1C5FA8&cache_seconds=0" alt="Linguagens"/>
 </p>
 
 <p align="center">
