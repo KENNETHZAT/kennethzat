@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="224" viewBox="0 0 900 224">
+<rect x="1" y="1" width="898" height="222" rx="12" fill="#032B5E" stroke="#1C5FA8" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="222" rx="4" fill="#00A2FF"/>
+<text x="38" y="44" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Engenheiro Eletrônico formado pela UNIP (2017–2021).</text>
+<text x="38" y="72" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Projeto placas de circuito impresso — do esquemático ao layout —</text>
+<text x="38" y="100" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0">e desenvolvo o firmware que roda nelas.</text>
+<text x="38" y="128" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0"></text>
+<text x="38" y="156" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Trabalho com ESP32, STM32, PIC, Arduino e RP2040, IoT,</text>
+<text x="38" y="184" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="17" font-weight="normal" fill="#FFFFFF" text-anchor="start" letter-spacing="0">instrumentação e IA aplicada à engenharia.</text>
+</svg>
