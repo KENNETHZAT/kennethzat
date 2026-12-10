@@ -59,7 +59,7 @@
 <p align="center">
   <img src="https://cdn.simpleicons.org/kicad/314CB0" width="52" height="52" alt="KiCad" title="KiCad"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icone-chip.svg" width="52" height="52" alt="Altium Designer" title="Altium Designer"/>
+  <img src="./assets/icone-altium.svg" width="52" height="52" alt="Altium Designer" title="Altium Designer"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="52" height="52" alt="Autodesk Eagle" title="Autodesk Eagle"/>
 </p>
@@ -73,7 +73,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="52" height="52" alt="Arduino IDE" title="Arduino IDE"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icone-chip.svg" width="52" height="52" alt="MPLAB IDE" title="MPLAB IDE"/>
+  <img src="./assets/icone-mplab.svg" width="52" height="52" alt="MPLAB IDE" title="MPLAB IDE"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/stmicroelectronics/3CB4E6" width="52" height="52" alt="STM32CubeIDE" title="STM32CubeIDE"/>
 </p>
@@ -89,7 +89,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="52" height="52" alt="Raspberry Pi" title="Raspberry Pi"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/icone-chip.svg" width="52" height="52" alt="Microchip PIC" title="Microchip PIC"/>
+  <img src="./assets/icone-pic.svg" width="52" height="52" alt="Microchip PIC" title="Microchip PIC"/>
 </p>
 
 <img src="./assets/cat-linguagens.svg" width="100%" alt="Linguagens"/>
