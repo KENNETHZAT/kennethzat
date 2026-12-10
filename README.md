@@ -1,78 +1,46 @@
 <!-- ==============================================================
      README de perfil — github.com/KENNETHZAT
-     Paleta Oficial ZAT v1.0 · tema ZAT Navy
-     Imagens SVG geradas por tools/gerar_svgs.py pessoal (não editar à mão)
+     Paleta Oficial ZAT v1.0 · tema ZAT Navy · SVGs animados
+     Imagens geradas por tools/gerar_svgs.py pessoal (não editar à mão)
      ============================================================== -->
 
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Kenneth Zat — Engenheiro Eletrônico — Hardware e Firmware — Do esquemático ao firmware, dou vida à placa"/>
+<img src="./assets/header.svg" width="100%" alt="Kenneth Zat — Engenheiro Eletrônico — Hardware, Firmware e IoT — Fundador da ZAT ELECTRONIC"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00A2FF&center=true&vCenter=true&width=520&lines=Projeto+de+PCB+%E2%80%94+do+esquem%C3%A1tico+ao+layout;Firmware+para+ESP32%2C+STM32%2C+PIC+e+RP2040;IoT%2C+automa%C3%A7%C3%A3o+e+instrumenta%C3%A7%C3%A3o" alt="Projeto de PCB, firmware e IoT"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/kennethzat/"><img src="https://img.shields.io/badge/LINKEDIN-KENNETH%20ZAT-0B4386?style=for-the-badge&logo=linkedin&logoColor=00A2FF&labelColor=021C40" alt="LINKEDIN-KENNETH%20ZAT"/></a>
-<a href="https://www.youtube.com/@kennethzat"><img src="https://img.shields.io/badge/YOUTUBE-@KENNETHZAT-0B4386?style=for-the-badge&logo=youtube&logoColor=00A2FF&labelColor=021C40" alt="YOUTUBE-@KENNETHZAT"/></a>
-<a href="https://github.com/zatelectronic"><img src="https://img.shields.io/badge/ZAT%20ELECTRONIC-ORGANIZA%C3%87%C3%83O-0B4386?style=for-the-badge&logo=github&logoColor=00A2FF&labelColor=021C40" alt="ZAT%20ELECTRONIC-ORGANIZA%C3%87%C3%83O"/></a>
+<a href="https://www.linkedin.com/in/kennethzat/"><img src="https://img.shields.io/badge/LINKEDIN-KENNETH%20ZAT-0B4386?style=for-the-badge&logo=linkedin&logoColor=00A2FF&labelColor=021C40" alt="LinkedIn: Kenneth Zat"/></a>
+<a href="https://www.youtube.com/@kennethzat"><img src="https://img.shields.io/badge/YOUTUBE-@KENNETHZAT-0B4386?style=for-the-badge&logo=youtube&logoColor=00A2FF&labelColor=021C40" alt="YouTube: @kennethzat"/></a>
+<a href="https://github.com/zatelectronic"><img src="https://img.shields.io/badge/ZAT%20ELECTRONIC-ORGANIZA%C3%87%C3%83O-0B4386?style=for-the-badge&logo=github&logoColor=00A2FF&labelColor=021C40" alt="Organização ZAT ELECTRONIC"/></a>
 
 </div>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-sobre-escuro.svg"/>
-  <img src="./assets/titulo-sobre.svg" width="100%" alt="01 · Sobre mim"/>
-</picture>
+<img src="./assets/titulo-sobre.svg" width="100%" alt="01 · Sobre mim"/>
 
-<img src="./assets/sobre.svg" width="100%" alt="Engenheiro Eletrônico formado pela UNIP (2017–2021). Projeto placas de circuito impresso, do esquemático ao layout, e desenvolvo o firmware que roda nelas. Trabalho com ESP32, STM32, PIC, Arduino e RP2040, IoT, instrumentação e IA aplicada à engenharia."/>
+<img src="./assets/sobre.svg" width="100%" alt="Kenneth Pereira Aguiar — Engenheiro Eletrônico (UNIP, 2017–2021) e fundador da ZAT ELECTRONIC. Projeta placas de circuito impresso e desenvolve o firmware que roda nelas."/>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-faco-escuro.svg"/>
-  <img src="./assets/titulo-faco.svg" width="100%" alt="02 · O que eu faço"/>
-</picture>
+<img src="./assets/titulo-faco.svg" width="100%" alt="02 · O que eu faço"/>
 
 <img src="./assets/cards.svg" width="100%" alt="Projeto de PCB, firmware, IoT e apps desktop"/>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-zat-escuro.svg"/>
-  <img src="./assets/titulo-zat.svg" width="100%" alt="03 · ZAT ELECTRONIC"/>
-</picture>
+<img src="./assets/titulo-zat.svg" width="100%" alt="03 · ZAT ELECTRONIC"/>
 
-<div align="center">
+<a href="https://github.com/zatelectronic"><img src="./assets/zat.svg" width="100%" alt="ZAT ELECTRONIC — projeto de PCB, firmware embarcado, IoT e automação. Projetos open source de placas, shields, módulos e firmware."/></a>
 
 <br/>
 
-<a href="https://github.com/zatelectronic">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-escura.png"/>
-  <img src="./assets/logo-clara.png" width="300" alt="Logo ZAT ELECTRONIC"/>
-</picture>
-</a>
-
-<br/><br/>
-
-Sou fundador da **ZAT ELECTRONIC** — projeto de PCB, firmware embarcado, IoT e automação.<br/>
-Os projetos open source (placas, shields, módulos e firmware) ficam na organização:
-
-<br/>
-
-<a href="https://github.com/zatelectronic"><img src="https://img.shields.io/badge/VER%20PROJETOS-github.com%2Fzatelectronic-0B4386?style=for-the-badge&logo=github&logoColor=00A2FF&labelColor=021C40" alt="Ver projetos da ZAT ELECTRONIC"/></a>
-
-</div>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-tecnologias-escuro.svg"/>
-  <img src="./assets/titulo-tecnologias.svg" width="100%" alt="04 · Tecnologias"/>
-</picture>
+<img src="./assets/titulo-tecnologias.svg" width="100%" alt="04 · Tecnologias"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/KiCad-0B4386?style=for-the-badge&logo=kicad&logoColor=00A2FF"/>
@@ -95,10 +63,7 @@ Os projetos open source (placas, shields, módulos e firmware) ficam na organiza
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-atividade-escuro.svg"/>
-  <img src="./assets/titulo-atividade.svg" width="100%" alt="05 · Atividade"/>
-</picture>
+<img src="./assets/titulo-atividade.svg" width="100%" alt="05 · Atividade"/>
 
 <p align="center">
   <img width="700" src="https://streak-stats.demolab.com?user=KENNETHZAT&locale=pt_BR&background=032B5E&border=1C5FA8&stroke=1C5FA8&ring=00A2FF&fire=00A2FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00A2FF&sideLabels=8CCBF2&dates=8CCBF2&card_width=700&border_radius=10" alt="Sequência de contribuições"/>
@@ -118,21 +83,18 @@ Os projetos open source (placas, shields, módulos e firmware) ficam na organiza
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/titulo-contato-escuro.svg"/>
-  <img src="./assets/titulo-contato.svg" width="100%" alt="06 · Contato"/>
-</picture>
+<img src="./assets/titulo-contato.svg" width="100%" alt="06 · Contato"/>
+
+<a href="mailto:contato@zatelectronic.com.br"><img src="./assets/contato.svg" width="100%" alt="Vamos conversar? Projetos de hardware, PCB e firmware — contato@zatelectronic.com.br"/></a>
 
 <p align="center">
-  <a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-contato%40zatelectronic.com.br-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E-mail contato@zatelectronic.com.br"/></a>
-  <a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WHATSAPP-CONTATO"/></a>
+  <a href="mailto:contato@zatelectronic.com.br"><img src="https://img.shields.io/badge/E--MAIL-contato%40zatelectronic.com.br-0B4386?style=for-the-badge&logo=gmail&logoColor=00A2FF&labelColor=021C40" alt="E-mail: contato@zatelectronic.com.br"/></a>
+  <a href="https://wa.me/5511968882001"><img src="https://img.shields.io/badge/WHATSAPP-CONTATO-0B4386?style=for-the-badge&logo=whatsapp&logoColor=00A2FF&labelColor=021C40" alt="WhatsApp"/></a>
   <br/>
-  <a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/INSTAGRAM-@ZATELECTRONIC-0B4386?style=for-the-badge&logo=instagram&logoColor=00A2FF&labelColor=021C40" alt="INSTAGRAM-@ZATELECTRONIC"/></a>
-  <a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC-0B4386?style=for-the-badge&logo=githubpages&logoColor=00A2FF&labelColor=021C40" alt="SITE-ZATELECTRONIC"/></a>
+  <a href="https://www.instagram.com/zatelectronic/"><img src="https://img.shields.io/badge/INSTAGRAM-@ZATELECTRONIC-0B4386?style=for-the-badge&logo=instagram&logoColor=00A2FF&labelColor=021C40" alt="Instagram: @zatelectronic"/></a>
+  <a href="https://zatelectronic.github.io"><img src="https://img.shields.io/badge/SITE-ZATELECTRONIC.GITHUB.IO-0B4386?style=for-the-badge&logo=githubpages&logoColor=00A2FF&labelColor=021C40" alt="Site: zatelectronic.github.io"/></a>
 </p>
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Kenneth Zat — Fundador da ZAT ELECTRONIC — Osasco/SP"/>
-
-<p align="center"><sub>⭐ Gostou de algum projeto? Deixe uma estrela · 🤝 Aberto a colaborações em hardware, PCB e firmware</sub></p>
+<img src="./assets/footer.svg" width="100%" alt="Kenneth Zat — Engenheiro Eletrônico — Fundador da ZAT ELECTRONIC"/>
